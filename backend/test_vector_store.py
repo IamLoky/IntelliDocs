@@ -20,7 +20,16 @@ print("Embedding shape:", embeddings.shape)
 
 # 3. Store embeddings
 vector_store = VectorStore()
-vector_store.add_chunks(chunks, embeddings)
+
+document_id = "test_document_1"
+filename = "CS670 PROJECT_REPORT.pdf"
+
+vector_store.add_chunks(
+    chunks,
+    embeddings,
+    document_id,
+    filename
+)
 
 print("Chunks stored:", len(chunks))
 
@@ -28,7 +37,11 @@ print("Chunks stored:", len(chunks))
 query = "What is private information retrieval?"
 query_embedding = embedder.generate_query_embedding(query)
 
-results = vector_store.search(query_embedding, top_k=3)
+results = vector_store.search(
+    query_embedding,
+    top_k=3,
+    document_id=document_id
+)
 
 # 5. Display results
 print("\nTop matching chunks:")

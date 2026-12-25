@@ -23,7 +23,15 @@ texts = [chunk["text"] for chunk in chunks]
 embeddings = embedder.generate_embeddings(texts)
 
 vector_store = VectorStore()
-vector_store.add_chunks(chunks, embeddings)
+document_id = "test_document_1"
+filename = "CS670 PROJECT_REPORT.pdf"
+
+vector_store.add_chunks(
+    chunks,
+    embeddings,
+    document_id,
+    filename
+)
 
 print("Document indexed successfully!")
 
