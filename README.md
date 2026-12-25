@@ -84,7 +84,7 @@ IntelliDocs/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/IamLoky/IntelliDocs
 cd IntelliDocs
 ```
 
