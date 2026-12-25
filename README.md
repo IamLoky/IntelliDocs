@@ -117,13 +117,23 @@ python -m uvicorn app.main:app --reload
 
 ### 3. Set up Ollama
 
-Install Ollama and download a compatible model:
+IntelliDocs uses Ollama to run the Qwen 2.5 0.5B language model locally.
+
+1. Install [Ollama](https://ollama.com/).
+2. Download the model:
 
 ```bash
-ollama pull <YOUR_MODEL_NAME>
+ollama pull qwen2.5:0.5b
 ```
 
-Ensure the model name matches the configuration in the backend.
+3. Ensure Ollama is running. The backend communicates with it through:
+
+```text
+http://localhost:11434/api/generate
+```
+
+The configured model is `qwen2.5:0.5b`.
+
 
 ### 4. Set up the frontend
 
