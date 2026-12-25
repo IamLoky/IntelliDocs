@@ -4,6 +4,12 @@ IntelliDocs is an AI-powered document assistant that allows users to upload PDF 
 
 Instead of relying solely on an LLM's pre-trained knowledge, IntelliDocs retrieves relevant passages from uploaded documents and uses them to generate context-aware answers with source references.
 
+
+## Application Preview
+
+![IntelliDocs Demo](frontend/public/intellidocs-demo.png)
+
+
 ## Features
 
 - **PDF Ingestion:** Upload and extract text from PDF documents.
