@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# ChromaDB and generated vector database
+chroma_db/
+**/chroma_db/
+
+# Frontend dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local application databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Local documents and uploaded PDFs
+backend/data/uploads/
+backend/data/sample/
